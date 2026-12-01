@@ -39,16 +39,16 @@ h1, h2 {
 
 // --- Fluted-glass hero backdrop ---
 // Image: assets/images/fluted-hero.jpg  (fades into the page at the bottom)
-.hero-section::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: url('../assets/images/fluted-hero.jpg') center top / cover no-repeat;
-  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
-          mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
-  pointer-events: none;
-  z-index: 0;
-}
+// .hero-section::before {
+//   content: '';
+//   position: absolute;
+//   inset: 0;
+//   // background: url('../assets/images/fluted-hero.jpg') center top / cover no-repeat;
+//   -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+//           mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+//   pointer-events: none;
+//   z-index: 0;
+// }
 
 // Reusable fluted ribs for any panel: add class="fluted"
 .fluted {

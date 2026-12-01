@@ -1153,6 +1153,41 @@ img {
   box-shadow: 0 0 20px rgba(155, 122, 255, 0.3);
 }
 
+button,
+input[type=button],
+input[type=submit],
+input[type=reset],
+[role=button],
+.btn-primary-glow,
+.btn-secondary-glow,
+.btn-ghost,
+.btn-outline-blue,
+.btn-outline-purple,
+.btn-sm,
+.btn-lg,
+.btn-icon,
+.card-btn-preview,
+.card-btn-case,
+.form-submit,
+.navbar-toggle,
+.scroll-down-btn {
+  white-space: nowrap;
+}
+
+.btn-primary-glow > *,
+.btn-secondary-glow > *,
+.btn-ghost > *,
+.btn-outline-blue > *,
+.btn-outline-purple > *,
+.card-btn-preview > *,
+.card-btn-case > *,
+.form-submit > *,
+.navbar-toggle > *,
+.scroll-down-btn > * {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .badge-open-work {
   display: flex;
   align-items: center;
@@ -1701,7 +1736,6 @@ img {
   flex-shrink: 0;
 }
 .card-btn-preview::before {
-  flex: 0 0 auto;
   content: "";
   position: absolute;
   inset: 0;
@@ -1709,8 +1743,6 @@ img {
   transition: opacity 0.3s ease;
   border-radius: inherit;
   pointer-events: none;
-  min-width: max-content;
-  flex-shrink: 0;
 }
 .card-btn-preview:hover::before {
   opacity: 1;
@@ -3770,17 +3802,6 @@ h1, h2 {
   font-weight: 500;
   font-size: 1.125rem;
   letter-spacing: -0.01em;
-}
-
-.hero-section::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("../assets/images/fluted-hero.jpg") center top/cover no-repeat;
-  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
-  pointer-events: none;
-  z-index: 0;
 }
 
 .fluted {
