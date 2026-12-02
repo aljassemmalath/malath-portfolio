@@ -249,7 +249,7 @@ const PAGES = {
 <section class="sec"><h2 class="d h2">${L("Industries", "القطاعات")}</h2><p class="lead" style="margin-top:0">${L("Government · Fintech and financial services · Healthcare · Legal · Real estate · SaaS and enterprise", "حكومي · التقنية المالية والخدمات المالية · الرعاية الصحية · القانوني · العقارات · SaaS والمؤسسات")}</p></section>`,
   contact:
     () => `<section class="top"><p class="mono">${L("Contact", "تواصل")}</p><h1 class="d h1">${L("Let’s build something meaningful.", "لنبنِ شيئًا ذا معنى.")}</h1>
-<p class="lead">${L("I’m open to professional opportunities, interesting digital product projects, and collaborations at the intersection of technology, design, and business.", "أنا منفتحة على الفرص المهنية ومشاريع المنتجات الرقمية المثيرة للاهتمام والتعاون في نقطة التقاء التقنية والتصميم والأعمال.")}</p></section>
+<p class="lead">${L("I’m open to professional opportunities, interesting digital product projects, and collaborations at the intersection of technology, design, and business.", "متاحة للفرص المهنية ومشاريع المنتجات الرقمية المثيرة للاهتمام والتعاون في نقطة التقاء التقنية والتصميم والأعمال.")}</p></section>
 <section class="sec" style="padding-top:0;border:0">${ul([
       [
         ["Professional opportunities", "فرص مهنية"],
