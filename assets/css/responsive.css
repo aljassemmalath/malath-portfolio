@@ -1,0 +1,125 @@
+/* Responsive breakpoints and reduced-motion behavior, in original cascade order. */
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1b120d;
+    --sf: #30201f;
+    --tx: #f6f0e8;
+    --hd: #ffffff;
+    --mu: #b8a596;
+    --ln: #4a3735;
+    --ac: #f58bae;
+    --on: #1b120d;
+    --fo: #f58bae;
+    color-scheme: dark;
+  }
+}
+
+@media (max-width: 860px) {
+  .navtoggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .nav {
+    display: none;
+    order: 3;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-top: 1px solid var(--ln);
+  }
+  .meta.nav-open .nav {
+    display: flex;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .logo-on-light {
+    display: none;
+  }
+  :root:not([data-theme="light"]) .logo-on-dark {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pg {
+    animation: in 0.45s var(--e) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+  .tile:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 1100px) {
+  .work {
+    grid-template-columns: 1fr;
+  }
+  .pv {
+    display: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .hub {
+    grid-template-columns: 1fr;
+    grid-template-areas: "d" "c" "s" "b";
+  }
+  .t1 {
+    min-height: 340px;
+  }
+  .sv-hero,
+  .p2,
+  .caps {
+    grid-template-columns: 1fr;
+  }
+  .sv-art {
+    min-height: 200px;
+  }
+  .row {
+    grid-template-columns: 36px 1fr auto;
+    row-gap: 2px;
+  }
+  .row .ro,
+  .row .st {
+    grid-column: 2;
+  }
+  .row .ar {
+    grid-row: 1;
+    grid-column: 3;
+  }
+  .tl article {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .kp-row1,
+  .kp-row2 {
+    grid-template-columns: 1fr;
+  }
+  .kp-v {
+    flex-direction: column;
+  }
+  .kp-v .kp-thumb {
+    flex-basis: auto;
+    border-right: 0;
+    border-bottom: 1px solid var(--ln);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kp-card:hover {
+    transform: none;
+  }
+}
